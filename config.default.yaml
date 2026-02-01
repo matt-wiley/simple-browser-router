@@ -1,0 +1,45 @@
+# URLRouter Default Configuration
+# Edit your personal config at: ~/Library/Application Support/URLRouter/config.yaml
+
+rules:
+  # Development domains
+  - domains:
+      - "localhost:*"
+      - "127.0.0.1:*"
+      - "*.dev"
+      - "*.local"
+      - "*.test"
+    browser: "Google Chrome"
+
+  # Work/Productivity tools
+  - domains:
+      - "*.notion.so"
+      - "notion.so"
+      - "*.linear.app"
+      - "linear.app"
+      - "*.figma.com"
+      - "figma.com"
+      - "*.slack.com"
+      - "slack.com"
+    browser: "Safari"
+
+  # Code repositories
+  - domains:
+      - "github.com"
+      - "*.github.com"
+      - "gitlab.com"
+      - "*.gitlab.com"
+    browser: "Firefox"
+
+  # Media sites
+  - domains:
+      - "youtube.com"
+      - "*.youtube.com"
+      - "*.netflix.com"
+      - "netflix.com"
+      - "*.spotify.com"
+      - "spotify.com"
+    browser: "Firefox"
+
+# Browser to use if no rules match
+default_browser: "Safari"
