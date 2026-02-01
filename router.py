@@ -5,8 +5,19 @@ URLRouter - Routes URLs to specific browsers based on domain matching rules.
 
 import sys
 import subprocess
-import yaml
 from pathlib import Path
+
+# Add bundled libraries to path (for PyYAML)
+# Check if we're running from inside an app bundle
+script_path = Path(__file__).resolve()
+if 'URLRouter.app/Contents/MacOS' in str(script_path):
+    # We're inside the app bundle - go up to Contents/ then to Resources/
+    contents_dir = script_path.parent.parent
+    lib_path = contents_dir / "Resources" / "lib" / "python"
+    if lib_path.exists():
+        sys.path.insert(0, str(lib_path))
+
+import yaml
 from urllib.parse import urlparse
 import fnmatch
 import os

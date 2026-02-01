@@ -1,0 +1,328 @@
+=== URLRouter Diagnostics ===
+
+1. Checking if app exists:
+total 0
+drwxr-xr-x@  3 matt  admin   96 Feb  1 15:48 .
+drwxrwxr-x  29 root  admin  928 Feb  1 15:48 ..
+drwxr-xr-x@  5 matt  admin  160 Feb  1 15:48 Contents
+
+2. Checking Info.plist:
+/Applications/URLRouter.app/Contents/Info.plist: OK
+
+3. Checking CFBundleIdentifier:
+com.urlrouter.app
+
+4. Checking CFBundleExecutable:
+URLRouter
+
+5. Checking if executable exists and is executable:
+-rwxr-xr-x@ 1 matt  admin  2158 Feb  1 15:48 /Applications/URLRouter.app/Contents/MacOS/URLRouter
+
+6. Checking URL schemes:
+(
+        {
+        CFBundleTypeRole = Viewer;
+        CFBundleURLName = "Web URL";
+        CFBundleURLSchemes =         (
+            http,
+            https
+        );
+    }
+)
+
+7. Checking Launch Services registration:
+bundle id:                  URLRouter (0x724)
+container:                  / (0x4)
+mount state:                mounted
+isOnRootVolume:             true 
+isSystemManaged:            true 
+isOnPrebootVolume:          false
+path:                       /Users/matt/Repospace/com/github/matt-wiley/simple-browser-router/URLRouter.app (0x1620)
+directory:                  ~
+name:                       URLRouter
+displayName:                URLRouter
+localizedNames:             "LSDefaultLocalizedValue" = "URLRouter"
+localizedShortNames:        "LSDefaultLocalizedValue" = "URLRouter"
+identifier:                 com.urlrouter.app
+version:                    1.0 ({length = 32, bytes = 0x01000000 00000000 00000000 00000000 ... 00000000 00000000 })
+platform:                   #
+executable:                 Contents/MacOS/URLRouter
+infoDictionary:             12 values (22036 (0x5614))
+                            {
+                                CFBundleDisplayName = URLRouter;
+                                CFBundleExecutable = URLRouter;
+                                CFBundleIdentifier = "com.urlrouter.app";
+                                CFBundleInfoDictionaryVersion = "6.0";
+                                CFBundleName = URLRouter;
+                                CFBundleNumericVersion = 16809984;
+                                CFBundlePackageType = APPL;
+                                CFBundleShortVersionString = "1.0.0";
+                                CFBundleSignature = "????";
+                                CFBundleVersion = "1.0.0";
+                                NSHighResolutionCapable = 1;
+                                NSPrincipalClass = NSApplication;
+                            }
+Intents:                    0 values (22040 (0x5618))
+                            {
+                            }
+class:                      kLSBundleClassApplication (0x2)
+sequenceNum:                1828
+versionString:              1.0.0
+displayVersion:             1.0.0
+mod date:                   2026-02-01 15:47 (POSIX 1769978856, 𝛥 2min 35sec)
+exec mod date:              2026-02-01 15:47 (POSIX 1769978856, 𝛥 2min 35sec)
+reg date:                   2026-02-01 15:47 (POSIX 1769978857, 𝛥 2min 34sec)
+rec mod date:               2026-02-01 15:47 (POSIX 1769978857, 𝛥 2min 34sec)
+uid:                        501
+--
+bundle:                     URLRouter (0x724)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.html
+--------------------------------------------------------------------------------
+claim id:                   URL (0x149c)
+localizedNames:             "LSDefaultLocalizedValue" = "URL"
+rank:                       Default
+bundle:                     URLRouter (0x724)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   .url
+--------------------------------------------------------------------------------
+claim id:                   Web URL (0x14a0)
+localizedNames:             "LSDefaultLocalizedValue" = "Web URL"
+rank:                       Default
+bundle:                     URLRouter (0x724)
+flags:                      url-type (0000000000000040)
+roles:                      Viewer (0000000000000002)
+bindings:                   http:, https:
+
+--------------------------------------------------------------------------------
+bundle id:                  ManagedClient (0x2b0)
+container:                  / (0x4)
+mount state:                mounted
+isOnRootVolume:             true 
+isSystemManaged:            true 
+isOnPrebootVolume:          false
+path:                       /System/Library/CoreServices/ManagedClient.app (0xfc8)
+directory:                  /System/Library/CoreServices
+name:                       ManagedClient
+localizedShortNames:        "ar" = ?, "ca" = ?, "cs" = ?, "da" = ?, "de" = ?, "el" = ?, "en" = ?, "en_AU" = ?, "en_GB" = ?, "es" = ?, "es_419" = ?, "es_US" = ?, "fi" = ?, "fr" = ?, "fr_CA" = ?, "he" = ?, "hi" = ?, "hr" = ?, "hu" = ?, "id" = ?, "it" = ?, "ja" = ?, "ko" = ?, "LSDefaultLocalizedValue" = "ManagedClient", "ms" = ?, "nl" = ?, "no" = ?, "pl" = ?, "pt_BR" = ?, "pt_PT" = ?, "ro" = ?, "ru" = ?, "sk" = ?, "sl" = ?, "sv" = ?, "th" = ?, "tr" = ?, "uk" = ?, "vi" = ?, "zh_CN" = ?, "zh_HK" = ?, "zh_TW" = ?
+teamID:                     0000000000
+identifier:                 com.apple.ManagedClient
+version:                    1800.0 ({length = 32, bytes = 0x08070000 00000000 00000000 00000000 ... 00000000 00000000 })
+platform:                   native
+executable:                 Contents/MacOS/ManagedClient
+--
+bundle id:                  URLRouter (0x730)
+container:                  / (0x4)
+mount state:                mounted
+isOnRootVolume:             true 
+isSystemManaged:            true 
+isOnPrebootVolume:          false
+path:                       /Applications/URLRouter.app (0x162c)
+directory:                  /Applications
+name:                       URLRouter
+displayName:                URLRouter
+localizedNames:             "LSDefaultLocalizedValue" = "URLRouter"
+localizedShortNames:        "LSDefaultLocalizedValue" = "URLRouter"
+identifier:                 com.urlrouter.app
+version:                    1.0 ({length = 32, bytes = 0x01000000 00000000 00000000 00000000 ... 00000000 00000000 })
+platform:                   #
+executable:                 Contents/MacOS/URLRouter
+infoDictionary:             12 values (22072 (0x5638))
+                            {
+                                CFBundleDisplayName = URLRouter;
+                                CFBundleExecutable = URLRouter;
+                                CFBundleIdentifier = "com.urlrouter.app";
+                                CFBundleInfoDictionaryVersion = "6.0";
+                                CFBundleName = URLRouter;
+                                CFBundleNumericVersion = 16809984;
+                                CFBundlePackageType = APPL;
+                                CFBundleShortVersionString = "1.0.0";
+                                CFBundleSignature = "????";
+                                CFBundleVersion = "1.0.0";
+                                NSHighResolutionCapable = 1;
+                                NSPrincipalClass = NSApplication;
+                            }
+Intents:                    0 values (22076 (0x563c))
+                            {
+                            }
+class:                      kLSBundleClassApplication (0x2)
+sequenceNum:                1840
+versionString:              1.0.0
+displayVersion:             1.0.0
+mod date:                   2026-02-01 15:48 (POSIX 1769978901, 𝛥 1min 50sec)
+exec mod date:              2026-02-01 15:48 (POSIX 1769978901, 𝛥 1min 50sec)
+reg date:                   2026-02-01 15:48 (POSIX 1769978901, 𝛥 1min 50sec)
+rec mod date:               2026-02-01 15:48 (POSIX 1769978901, 𝛥 1min 50sec)
+uid:                        501
+--
+bundle:                     URLRouter (0x730)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.html
+--------------------------------------------------------------------------------
+claim id:                   URL (0x14c0)
+localizedNames:             "LSDefaultLocalizedValue" = "URL"
+rank:                       Default
+bundle:                     URLRouter (0x730)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   .url
+--------------------------------------------------------------------------------
+claim id:                   Web URL (0x14c4)
+localizedNames:             "LSDefaultLocalizedValue" = "Web URL"
+rank:                       Default
+bundle:                     URLRouter (0x730)
+flags:                      url-type (0000000000000040)
+roles:                      Viewer (0000000000000002)
+bindings:                   http:, https:
+
+--------------------------------------------------------------------------------
+bundle id:                  WatchFaceAlert (0x2bc)
+container:                  / (0x4)
+mount state:                mounted
+isOnRootVolume:             true 
+isSystemManaged:            true 
+isOnPrebootVolume:          false
+path:                       /System/Library/CoreServices/WatchFaceAlert.app (0xfd8)
+directory:                  /System/Library/CoreServices
+name:                       WatchFaceAlert
+displayName:                WatchFaceAlert
+localizedNames:             "ar" = "مساعدة واجهات الساعة", "Base" = ?, "ca" = "Ajuda de l’esfera de rellotge", "cs" = "Nápověda pro ciferníky", "da" = "Hjælp til Urskive", "de" = "Zifferblatt-Hilfe", "el" = "Βοήθεια για την πρόσοψη ρολογιού", "en" = "Watch Face Help", "en_AU" = "Watch Face Help", "en_GB" = "Watch Face Help", "es" = "Ayuda de la esfera", "es_419" = "Ayuda de carátulas", "fi" = "Kellotaulu-ohje", "fr" = "Aide Cadran", "fr_CA" = "Aide Cadrans", "he" = "עזרה בנושא ״עיצוב שעון״", "hi" = "घड़ी का फ़ेस सहायता", "hr" = "Pomoć za brojčanik sata", "hu" = "Az óraszámlap súgója", "id" = "Bantuan Wajah Jam", "it" = "Aiuto quadranti", "ja" = "文字盤ヘルプ", "ko" = "시계 페이스 도움말", "LSDefaultLocalizedValue" = "WatchFaceAlert", "ms" = "Bantuan Muka Jam", "nl" = "Wijzerplaat Help", "no" = "Hjelp for Urskive", "pl" = "Pomoc tarczy", "pt" = "Ajuda do Mostrador", "pt_PT" = "Ajuda do mostrador", "ro" = "Ajutor cadran de ceas", "ru" = "Справка циферблатов", "sk" = "Pomocník pre ciferník", "sl" = "Pomoč za številčnico", "sv" = "Urtavla Hjälp", "th" = "วิธีใช้หน้าปัดนาฬิกา", "tr" = "Saat Kadranı Yardım", "uk" = "Довідка циферблата", "vi" = "Trợ giúp về mặt đồng hồ", "zh_CN" = "表盘帮助", "zh_HK" = "錶面輔助說明", "zh_TW" = "錶面輔助使用"
+localizedShortNames:        "ar" = ?, "Base" = ?, "ca" = ?, "cs" = ?, "da" = ?, "de" = ?, "el" = ?, "en" = ?, "en_AU" = ?, "en_GB" = ?, "es" = ?, "es_419" = ?, "fi" = ?, "fr" = ?, "fr_CA" = ?, "he" = ?, "hi" = ?, "hr" = ?, "hu" = ?, "id" = ?, "it" = ?, "ja" = ?, "ko" = ?, "LSDefaultLocalizedValue" = "WatchFaceAlert", "ms" = ?, "nl" = ?, "no" = ?, "pl" = ?, "pt" = ?, "pt_PT" = ?, "ro" = ?, "ru" = ?, "sk" = ?, "sl" = ?, "sv" = ?, "th" = ?, "tr" = ?, "uk" = ?, "vi" = ?, "zh_CN" = ?, "zh_HK" = ?, "zh_TW" = ?
+teamID:                     0000000000
+identifier:                 com.apple.WatchFaceAlert
+version:                    1.0 ({length = 32, bytes = 0x01000000 00000000 00000000 00000000 ... 00000000 00000000 })
+--
+bundle:                     URLRouter (0x724)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.html
+
+--------------------------------------------------------------------------------
+claim id:                   2564 (0xa04)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Viewer (0000000000000002)
+bindings:                   org.khronos.ktx
+
+--------------------------------------------------------------------------------
+claim id:                   URL (0x149c)
+localizedNames:             "LSDefaultLocalizedValue" = "URL"
+rank:                       Default
+bundle:                     URLRouter (0x724)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   .url
+
+--------------------------------------------------------------------------------
+claim id:                   2568 (0xa08)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Viewer (0000000000000002)
+bindings:                   com.google.webp, org.webmproject.webp
+
+--------------------------------------------------------------------------------
+claim id:                   Web URL (0x14a0)
+localizedNames:             "LSDefaultLocalizedValue" = "Web URL"
+rank:                       Default
+bundle:                     URLRouter (0x724)
+flags:                      url-type (0000000000000040)
+roles:                      Viewer (0000000000000002)
+bindings:                   http:, https:
+
+--------------------------------------------------------------------------------
+claim id:                   2572 (0xa0c)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Viewer (0000000000000002)
+bindings:                   com.microsoft.dds
+
+--------------------------------------------------------------------------------
+claim id:                   2576 (0xa10)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.xbitmap-image
+
+--
+bundle:                     URLRouter (0x730)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.html
+
+--------------------------------------------------------------------------------
+claim id:                   2600 (0xa28)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Editor (0000000000000004)
+bindings:                   com.truevision.tga-image
+
+--------------------------------------------------------------------------------
+claim id:                   URL (0x14c0)
+localizedNames:             "LSDefaultLocalizedValue" = "URL"
+rank:                       Default
+bundle:                     URLRouter (0x730)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   .url
+
+--------------------------------------------------------------------------------
+claim id:                   2604 (0xa2c)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Editor (0000000000000004)
+bindings:                   com.sgi.sgi-image
+
+--------------------------------------------------------------------------------
+claim id:                   Web URL (0x14c4)
+localizedNames:             "LSDefaultLocalizedValue" = "Web URL"
+rank:                       Default
+bundle:                     URLRouter (0x730)
+flags:                      url-type (0000000000000040)
+roles:                      Viewer (0000000000000002)
+bindings:                   http:, https:
+
+--------------------------------------------------------------------------------
+claim id:                   2608 (0xa30)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-internal  doc-type  resolves-icloud-conflicts (0000000000000224)
+roles:                      Viewer (0000000000000002)
+bindings:                   com.adobe.photoshop-image
+
+--------------------------------------------------------------------------------
+claim id:                   2612 (0xa34)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Viewer (0000000000000002)
+bindings:                   com.apple.macpaint-image
+
+
+8. Checking what handles http URLs:
+bindings:                   http:, https:
+bindings:                   http:
+bindings:                   http:, https:
+bindings:                   http:, https:
+bindings:                   http:
+
+9. Trying to open the app:
+Unable to find application named 'URLRouter'
+Result: 1
+
+10. Checking extended attributes:
+com.apple.provenance: 
+
+11. Check if app is in quarantine:
+xattr: /Applications/URLRouter.app: No such xattr: com.apple.quarantine
+OK: Not quarantined
+
+=== End Diagnostics ===

@@ -29,3 +29,4 @@ URLRouter-v*.zip
 *.swp
 *.swo
 *~
+**/.local/

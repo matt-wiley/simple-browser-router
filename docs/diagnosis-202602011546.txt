@@ -1,0 +1,377 @@
+=== URLRouter Diagnostics ===
+
+1. Checking if app exists:
+total 0
+drwxr-xr-x@  3 matt  admin   96 Feb  1 15:40 .
+drwxrwxr-x  29 root  admin  928 Feb  1 15:40 ..
+drwxr-xr-x@  5 matt  admin  160 Feb  1 15:40 Contents
+
+2. Checking Info.plist:
+/Applications/URLRouter.app/Contents/Info.plist: OK
+
+3. Checking CFBundleIdentifier:
+com.urlrouter.app
+
+4. Checking CFBundleExecutable:
+URLRouter
+
+5. Checking if executable exists and is executable:
+-rwxr-xr-x@ 1 matt  admin  310 Feb  1 15:40 /Applications/URLRouter.app/Contents/MacOS/URLRouter
+
+6. Checking URL schemes:
+(
+        {
+        CFBundleTypeRole = Viewer;
+        CFBundleURLName = "Web URL";
+        CFBundleURLSchemes =         (
+            http,
+            https
+        );
+    }
+)
+
+7. Checking Launch Services registration:
+bundle id:                  URLRouter (0x6f0)
+container:                  / (0x4)
+mount state:                mounted
+isOnRootVolume:             true 
+isSystemManaged:            true 
+isOnPrebootVolume:          false
+path:                       /Users/matt/Repospace/com/github/matt-wiley/simple-browser-router/URLRouter.app (0x15ec)
+directory:                  ~
+name:                       URLRouter
+displayName:                URLRouter
+localizedNames:             "LSDefaultLocalizedValue" = "URLRouter"
+localizedShortNames:        "LSDefaultLocalizedValue" = "URLRouter"
+identifier:                 com.urlrouter.app
+version:                    1.0 ({length = 32, bytes = 0x01000000 00000000 00000000 00000000 ... 00000000 00000000 })
+platform:                   #
+executable:                 Contents/MacOS/URLRouter
+infoDictionary:             13 values (21880 (0x5578))
+                            {
+                                CFBundleDisplayName = URLRouter;
+                                CFBundleExecutable = URLRouter;
+                                CFBundleIdentifier = "com.urlrouter.app";
+                                CFBundleInfoDictionaryVersion = "6.0";
+                                CFBundleName = URLRouter;
+                                CFBundleNumericVersion = 16809984;
+                                CFBundlePackageType = APPL;
+                                CFBundleShortVersionString = "1.0.0";
+                                CFBundleSignature = "????";
+                                CFBundleVersion = "1.0.0";
+                                LSArchitecturePriority =     (
+                                    "x86_64",
+                                    arm64
+                                );
+                                NSHighResolutionCapable = 1;
+                                NSPrincipalClass = NSApplication;
+                            }
+Intents:                    0 values (21884 (0x557c))
+                            {
+                            }
+class:                      kLSBundleClassApplication (0x2)
+sequenceNum:                1776
+versionString:              1.0.0
+displayVersion:             1.0.0
+mod date:                   2026-02-01 15:38 (POSIX 1769978308, 𝛥 7min 51sec)
+--
+bundle:                     URLRouter (0x6f0)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.html
+--------------------------------------------------------------------------------
+claim id:                   URL (0x13ec)
+localizedNames:             "LSDefaultLocalizedValue" = "URL"
+rank:                       Default
+bundle:                     URLRouter (0x6f0)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   .url
+--------------------------------------------------------------------------------
+claim id:                   Web URL (0x13f0)
+localizedNames:             "LSDefaultLocalizedValue" = "Web URL"
+rank:                       Default
+bundle:                     URLRouter (0x6f0)
+flags:                      url-type (0000000000000040)
+roles:                      Viewer (0000000000000002)
+bindings:                   http:, https:
+--------------------------------------------------------------------------------
+claim id:                   Default Apps Claim (0x13f4)
+localizedNames:             "LSDefaultLocalizedValue" = "Default Apps Claim"
+rank:                       Default
+bundle:                     URLRouter (0x6f0)
+flags:                      doc-type  default-apps-claim (0000000000002020)
+roles:                      Viewer (0000000000000002)
+bindings:                   com.apple.default-app.web-browser
+
+--------------------------------------------------------------------------------
+bundle id:                  Paired Devices (0x27c)
+container:                  / (0x4)
+mount state:                mounted
+isOnRootVolume:             true 
+isSystemManaged:            true 
+isOnPrebootVolume:          false
+path:                       /System/Library/CoreServices/Paired Devices.app (0xf88)
+directory:                  /System/Library/CoreServices
+name:                       Paired Devices
+displayName:                Paired Devices
+localizedNames:             "ar" = "الأجهزة المقترنة", "Base" = ?, "ca" = "Dispositius Enllaçats", "cs" = "Spárovaná zařízení", "da" = "Parrede enheder", "de" = "Gekoppelte Geräte", "el" = "Ζευγοποιημένες συσκευές", "en" = "Paired Devices", "en_AU" = "Paired Devices", "en_GB" = "Paired Devices", "es" = "Dispositivos Enlazados", "es_419" = "Dispositivos enlazados", "fi" = "Laiteparit", "fr" = "Appareils jumelés", "fr_CA" = "Appareils jumelés", "he" = "מכשירים מקושרים", "hi" = "पेयर्ड डिवाइस", "hr" = "Upareni uređaji", "hu" = "Párosított eszközök", "id" = "Perangkat yang Dipasangkan", "it" = "Dispositivi abbinati", "ja" = "ペアリング済みのデバイス", "ko" = "페어링된 기기", "LSDefaultLocalizedValue" = "Paired Devices", "ms" = "Peranti Dipasangkan", "nl" = "Gekoppelde apparaten", "no" = "Sammenkoblede enheter", "pl" = "Urządzenia połączone w parę", "pt" = "Dispositivos Emparelhados", "pt_PT" = "Dispositivos Emparelhados", "ro" = "Dispozitive asociate", "ru" = "Связывание устройств", "sk" = "Spárované zariadenia", "sl" = "Seznanjene naprave", "sv" = "Parkopplade enheter", "th" = "อุปกรณ์ที่จับคู่", "tr" = "Eşlenmiş Aygıtlar", "uk" = "Спарені пристрої", "vi" = "Thiết bị đã ghép đôi", "zh_CN" = "配对的设备", "zh_HK" = "配對的裝置", "zh_TW" = "配對的裝置"
+localizedShortNames:        "ar" = "الأجهزة المقترنة", "Base" = ?, "ca" = "Dispositius Enllaçats", "cs" = "Spárovaná zařízení", "da" = "Parrede enheder", "de" = "Gekoppelte Geräte", "el" = "Ζευγοποιημένες συσκευές", "en" = "Paired Devices", "en_AU" = "Paired Devices", "en_GB" = "Paired Devices", "es" = "Dispositivos Enlazados", "es_419" = "Dispositivos enlazados", "fi" = "Laiteparit", "fr" = "Appareils jumelés", "fr_CA" = "Appareils jumelés", "he" = "מכשירים מקושרים", "hi" = "पेयर्ड डिवाइस", "hr" = "Upareni uređaji", "hu" = "Párosított eszközök", "id" = "Perangkat yang Dipasangkan", "it" = "Dispositivi abbinati", "ja" = "ペアリング済みのデバイス", "ko" = "페어링된 기기", "LSDefaultLocalizedValue" = "Paired Devices", "ms" = "Peranti Dipasangkan", "nl" = "Gekoppelde apparaten", "no" = "Sammenkoblede enheter", "pl" = "Urządzenia połączone w parę", "pt" = "Dispositivos Emparelhados", "pt_PT" = "Dispositivos Emparelhados", "ro" = "Dispozitive asociate", "ru" = "Связывание устройств", "sk" = "Spárované zariadenia", "sl" = "Seznanjene naprave", "sv" = "Parkopplade enheter", "th" = "อุปกรณ์ที่จับคู่", "tr" = "Eşlenmiş Aygıtlar", "uk" = "Спарені пристрої", "vi" = "Thiết bị đã ghép đôi", "zh_CN" = "配对的设备", "zh_HK" = "配對的裝置", "zh_TW" = "配對的裝置"
+teamID:                     0000000000
+identifier:                 com.apple.PairedDevices
+version:                    715.2 ({length = 32, bytes = 0xcb020000 00000000 02000000 00000000 ... 00000000 00000000 })
+--
+bundle id:                  URLRouter (0x718)
+container:                  / (0x4)
+mount state:                mounted
+isOnRootVolume:             true 
+isSystemManaged:            true 
+isOnPrebootVolume:          false
+path:                       /Applications/URLRouter.app (0x1614)
+directory:                  /Applications
+name:                       URLRouter
+displayName:                URLRouter
+localizedNames:             "LSDefaultLocalizedValue" = "URLRouter"
+localizedShortNames:        "LSDefaultLocalizedValue" = "URLRouter"
+identifier:                 com.urlrouter.app
+version:                    1.0 ({length = 32, bytes = 0x01000000 00000000 00000000 00000000 ... 00000000 00000000 })
+platform:                   #
+executable:                 Contents/MacOS/URLRouter
+infoDictionary:             13 values (22000 (0x55f0))
+                            {
+                                CFBundleDisplayName = URLRouter;
+                                CFBundleExecutable = URLRouter;
+                                CFBundleIdentifier = "com.urlrouter.app";
+                                CFBundleInfoDictionaryVersion = "6.0";
+                                CFBundleName = URLRouter;
+                                CFBundleNumericVersion = 16809984;
+                                CFBundlePackageType = APPL;
+                                CFBundleShortVersionString = "1.0.0";
+                                CFBundleSignature = "????";
+                                CFBundleVersion = "1.0.0";
+                                LSArchitecturePriority =     (
+                                    "x86_64",
+                                    arm64
+                                );
+                                NSHighResolutionCapable = 1;
+                                NSPrincipalClass = NSApplication;
+                            }
+Intents:                    0 values (22004 (0x55f4))
+                            {
+                            }
+class:                      kLSBundleClassApplication (0x2)
+sequenceNum:                1816
+versionString:              1.0.0
+displayVersion:             1.0.0
+mod date:                   2026-02-01 15:40 (POSIX 1769978421, 𝛥 5min 58sec)
+--
+bundle:                     URLRouter (0x718)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.html
+--------------------------------------------------------------------------------
+claim id:                   URL (0x146c)
+localizedNames:             "LSDefaultLocalizedValue" = "URL"
+rank:                       Default
+bundle:                     URLRouter (0x718)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   .url
+--------------------------------------------------------------------------------
+claim id:                   Web URL (0x1470)
+localizedNames:             "LSDefaultLocalizedValue" = "Web URL"
+rank:                       Default
+bundle:                     URLRouter (0x718)
+flags:                      url-type (0000000000000040)
+roles:                      Viewer (0000000000000002)
+bindings:                   http:, https:
+--------------------------------------------------------------------------------
+claim id:                   Default Apps Claim (0x1474)
+localizedNames:             "LSDefaultLocalizedValue" = "Default Apps Claim"
+rank:                       Default
+bundle:                     URLRouter (0x718)
+flags:                      doc-type  default-apps-claim (0000000000002020)
+roles:                      Viewer (0000000000000002)
+bindings:                   com.apple.default-app.web-browser
+
+--------------------------------------------------------------------------------
+bundle id:                  IOUIAgent (0x2a4)
+container:                  / (0x4)
+mount state:                mounted
+isOnRootVolume:             true 
+isSystemManaged:            true 
+isOnPrebootVolume:          false
+path:                       /System/Library/CoreServices/IOUIAgent.app (0xfbc)
+directory:                  /System/Library/CoreServices
+name:                       IOUIAgent
+localizedShortNames:        "ar" = ?, "ca" = ?, "cs" = ?, "da" = ?, "de" = ?, "el" = ?, "en" = ?, "en_AU" = ?, "en_GB" = ?, "es" = ?, "es_419" = ?, "fi" = ?, "fr" = ?, "fr_CA" = ?, "he" = ?, "hi" = ?, "hr" = ?, "hu" = ?, "id" = ?, "it" = ?, "ja" = ?, "ko" = ?, "LSDefaultLocalizedValue" = "IOUIAgent", "ms" = ?, "nl" = ?, "no" = ?, "pl" = ?, "pt_BR" = ?, "pt_PT" = ?, "ro" = ?, "ru" = ?, "sk" = ?, "sl" = ?, "sv" = ?, "th" = ?, "tr" = ?, "uk" = ?, "vi" = ?, "zh_CN" = ?, "zh_HK" = ?, "zh_TW" = ?
+teamID:                     0000000000
+identifier:                 com.apple.IOUIAgent
+version:                    1.0 ({length = 32, bytes = 0x01000000 00000000 00000000 00000000 ... 00000000 00000000 })
+platform:                   native
+executable:                 Contents/MacOS/IOUIAgent
+--
+bundle:                     URLRouter (0x6f0)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.html
+
+--------------------------------------------------------------------------------
+claim id:                   2388 (0x954)
+rank:                       Default
+bundle:                     Books (0x3b8)
+flags:                      apple-internal  doc-type (0000000000000024)
+roles:                      Viewer (0000000000000002)
+bindings:                   com.digidesign.sd2-audio
+
+--------------------------------------------------------------------------------
+claim id:                   URL (0x13ec)
+localizedNames:             "LSDefaultLocalizedValue" = "URL"
+rank:                       Default
+bundle:                     URLRouter (0x6f0)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   .url
+
+--------------------------------------------------------------------------------
+claim id:                   2392 (0x958)
+rank:                       Default
+bundle:                     Books (0x3b8)
+flags:                      apple-internal  doc-type (0000000000000024)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.au-audio
+
+--------------------------------------------------------------------------------
+claim id:                   Web URL (0x13f0)
+localizedNames:             "LSDefaultLocalizedValue" = "Web URL"
+rank:                       Default
+bundle:                     URLRouter (0x6f0)
+flags:                      url-type (0000000000000040)
+roles:                      Viewer (0000000000000002)
+bindings:                   http:, https:
+
+--------------------------------------------------------------------------------
+claim id:                   2396 (0x95c)
+rank:                       Default
+bundle:                     Books (0x3b8)
+flags:                      apple-internal  doc-type (0000000000000024)
+roles:                      Viewer (0000000000000002)
+bindings:                   com.microsoft.waveform-audio
+
+--------------------------------------------------------------------------------
+claim id:                   Default Apps Claim (0x13f4)
+localizedNames:             "LSDefaultLocalizedValue" = "Default Apps Claim"
+rank:                       Default
+bundle:                     URLRouter (0x6f0)
+flags:                      doc-type  default-apps-claim (0000000000002020)
+roles:                      Viewer (0000000000000002)
+bindings:                   com.apple.default-app.web-browser
+
+--------------------------------------------------------------------------------
+claim id:                   Folder (0x960)
+localizedNames:             "ar" = ?, "Base" = ?, "ca" = ?, "cs" = ?, "da" = ?, "de" = ?, "el" = ?, "en" = ?, "en_AU" = ?, "en_GB" = ?, "es" = ?, "es_419" = ?, "es_US" = ?, "fi" = ?, "fr" = ?, "fr_CA" = ?, "he" = ?, "hi" = ?, "hr" = ?, "hu" = ?, "id" = ?, "it" = ?, "ja" = ?, "ko" = ?, "LSDefaultLocalizedValue" = "Folder", "ms" = ?, "nl" = ?, "no" = ?, "pl" = ?, "pt_BR" = ?, "pt_PT" = ?, "ro" = ?, "ru" = ?, "sk" = ?, "sl" = ?, "sv" = ?, "th" = ?, "tr" = ?, "uk" = ?, "vi" = ?, "zh_CN" = ?, "zh_HK" = ?, "zh_TW" = ?
+rank:                       Default
+bundle:                     Books (0x3b8)
+flags:                      apple-internal  doc-type  uti-wildcard (0000000000000424)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.folder
+
+--------------------------------------------------------------------------------
+claim id:                   Audible Format 4 (0x964)
+localizedNames:             "ar" = "تنسيق Audible ‏٤", "Base" = ?, "ca" = "Format 4 d’Audible", "cs" = "Audible Format 4", "da" = "Audible-format 4", "de" = "Audible Format 4", "el" = "Audible μορφή 4", "en" = "Audible Format 4", "en_AU" = "Audible Format 4", "en_GB" = "Audible Format 4", "es" = "Audible (formato .aa)", "es_419" = "Formato 4 de Audible", "es_US" = "Formato 4 de Audible", "fi" = "Audible Format 4", "fr" = "Audible format 4", "fr_CA" = "Audible Format 4", "he" = "‏Audible פורמט 4", "hi" = "Audible फ़ॉर्मैट 4", "hr" = "Audible format 4", "hu" = "Audible formátum 4", "id" = "Audible Format 4", "it" = "Audible (Formato 4)", "ja" = "Audible Format 4", "ko" = "Audible Format 4", "LSDefaultLocalizedValue" = "Audible Format 4", "ms" = "Format Audible 4", "nl" = "Audible Format 4", "no" = "Audible Format 4", "pl" = "Audible Format 4", "pt_BR" = "Formato Audible 4", "pt_PT" = "Audible Format 4", "ro" = "Format Audible 4", "ru" = "Audible (формат 4)", "sk" = "Audible Format 4", "sl" = "Oblika zapisa Audible 4", "sv" = "Audible - format 4", "th" = "Audible แบบที่ 4", "tr" = "Audible Format 4", "uk" = "Audible Format 4", "vi" = "Định dạng Audible 4", "zh_CN" = "Audible格式4", "zh_HK" = "Audible格式4", "zh_TW" = "Audible格式4"
+rank:                       Default
+bundle:                     Books (0x3b8)
+flags:                      apple-default  apple-internal  doc-type (0000000000000025)
+roles:                      Viewer (0000000000000002)
+--
+bundle:                     URLRouter (0x718)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.html
+
+--------------------------------------------------------------------------------
+claim id:                   2516 (0x9d4)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Editor (0000000000000004)
+bindings:                   public.tiff
+
+--------------------------------------------------------------------------------
+claim id:                   URL (0x146c)
+localizedNames:             "LSDefaultLocalizedValue" = "URL"
+rank:                       Default
+bundle:                     URLRouter (0x718)
+flags:                      doc-type (0000000000000020)
+roles:                      Viewer (0000000000000002)
+bindings:                   .url
+
+--------------------------------------------------------------------------------
+claim id:                   2520 (0x9d8)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.camera-raw-image
+
+--------------------------------------------------------------------------------
+claim id:                   Web URL (0x1470)
+localizedNames:             "LSDefaultLocalizedValue" = "Web URL"
+rank:                       Default
+bundle:                     URLRouter (0x718)
+flags:                      url-type (0000000000000040)
+roles:                      Viewer (0000000000000002)
+bindings:                   http:, https:
+
+--------------------------------------------------------------------------------
+claim id:                   2524 (0x9dc)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.heif
+
+--------------------------------------------------------------------------------
+claim id:                   Default Apps Claim (0x1474)
+localizedNames:             "LSDefaultLocalizedValue" = "Default Apps Claim"
+rank:                       Default
+bundle:                     URLRouter (0x718)
+flags:                      doc-type  default-apps-claim (0000000000002020)
+roles:                      Viewer (0000000000000002)
+bindings:                   com.apple.default-app.web-browser
+
+--------------------------------------------------------------------------------
+claim id:                   2528 (0x9e0)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.heifs
+
+--------------------------------------------------------------------------------
+claim id:                   2532 (0x9e4)
+rank:                       Default
+bundle:                     Preview (0x3dc)
+flags:                      apple-default  apple-internal  doc-type  resolves-icloud-conflicts (0000000000000225)
+roles:                      Viewer (0000000000000002)
+bindings:                   public.avif
+
+
+8. Checking what handles http URLs:
+bindings:                   http:, https:
+bindings:                   http:
+bindings:                   http:, https:
+bindings:                   http:, https:
+bindings:                   http:
+
+9. Trying to open the app:
+Result: 0
+
+10. Checking extended attributes:
+com.apple.provenance: 
+
+11. Check if app is in quarantine:
+xattr: /Applications/URLRouter.app: No such xattr: com.apple.quarantine
+OK: Not quarantined
+
+=== End Diagnostics ===
